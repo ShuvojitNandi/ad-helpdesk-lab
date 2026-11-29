@@ -34,4 +34,4 @@ Runbooks for each: [password reset](runbooks/password-reset.md),
 
 
 ## Note
-This is a lab. Accounts use a shared starting password, which you'd never do in a real environment.
+This is a lab. Accounts use a shared starting password, which I would never do in a real environment.
