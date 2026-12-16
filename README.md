@@ -1,6 +1,6 @@
 # Active Directory Help Desk Lab
 
-A small Windows domain I built in VirtualBox to practice the kind of
+A small Windows domain built in VirtualBox to practice the kind of
 requests a help desk gets every day: password resets, locked accounts,
 and folder access.
 
